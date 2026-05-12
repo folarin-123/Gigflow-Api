@@ -1,0 +1,21 @@
+{
+  "provider": {
+    "fullName": "John Doe",
+    "email": "john.doe@example.com",
+    "phoneNumber": "+1234567890",
+    "skillCategory": "Web Dev",
+    "gender": "Male",
+    "address": "123 Main Street, New York, NY 10001",
+    "isVerified": true
+  },
+ 
+  "apiEndpoints": {
+    "create": "POST /providers",
+    "getAll": "GET /providers",
+    "getOne": "GET /providers/:id",
+    "update": "PATCH /providers/:id",
+    "verify": "PATCH /providers/:id/verify",
+    "delete": "DELETE /providers/:id",
+    "filterBySkill": "GET /providers?skill=Web Dev"
+  }
+}
